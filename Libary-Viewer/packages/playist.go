@@ -39,7 +39,7 @@ func GetRez(sellist []string) []*fyne.StaticResource{
 
 func AbulmCoverGet( start int,end int) []*fyne.StaticResource{
  //puts files into list
-   var dir string = "/home/uips/MUSIC/"
+   var dir string = "/muisc"
    List = []string{}
    files, errr := os.ReadDir(dir)
    if errr != nil{
