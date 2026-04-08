@@ -1,4 +1,4 @@
-also you ahve to edit the code to were your music is its in playlist.go
+also you have to edit the code to were your music is its in playlist.go
 Just Go Into The packages folder and type (go build .)
 then do (chmod +x packages)
 then (./packages) to run it
